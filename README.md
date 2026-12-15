@@ -75,7 +75,7 @@ The forms post to Formspree (form ID `xpqeozlb`). Each form sends a hidden
 
 ## Open items
 
-- **Partner logos:** @kapitan, Datap and datavloot have no logo yet and are shown as
+- **Partner logos:** @kapitan and Datap have no logo yet and are shown as
   wordmarks. Put the files in `assets/partners/` (SVG preferred) and swap them in on
   `partners.html` and `index.html`.
 - **Fonts:** they load from the Google Fonts CDN. The brand guideline says to
