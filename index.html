@@ -95,6 +95,14 @@
     mask: url("assets/mozilla/Scribble_01_Light.svg") no-repeat center / contain;
   }
 
+  /* ---------- milestone (OW2) ---------- */
+  .sec.milestone { padding: 72px 0; border-bottom: 2px solid var(--ink); }
+  .milestone-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+  .milestone .eyebrow { color: var(--ink-70); }
+  .milestone h2 { margin: 0; max-width: 16ch; }
+  .milestone p { font-size: 19px; line-height: 1.65; margin: 0 0 28px; max-width: 52ch; }
+  .milestone .btn:hover { box-shadow: 5px 5px 0 var(--paper); }
+
   /* ---------- problem ---------- */
   .problem-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 64px; align-items: start; }
   .stat-big { font-family: var(--font-display); font-weight: 700; font-size: clamp(96px, 11vw, 160px); line-height: .9; letter-spacing: -0.03em; }
@@ -176,7 +184,8 @@
   .cta-quiet a:hover { color: var(--cyan); }
 
   @media (max-width: 920px) {
-    .hero-grid, .problem-grid, .def-grid, .switch-grid, .cases-grid { grid-template-columns: 1fr; }
+    .hero-grid, .milestone-grid, .problem-grid, .def-grid, .switch-grid, .cases-grid { grid-template-columns: 1fr; }
+    .milestone-grid { gap: 28px; }
     .steps-grid { grid-template-columns: 1fr; }
     .partner-tile { flex-basis: calc((100% - 20px) / 2); }
     .cta-main { grid-template-columns: 1fr; }
@@ -256,6 +265,22 @@
     <span>Open <span class="dot">·</span> Sovereign <span class="dot">·</span> Flexible <span class="dot">·</span> Open <span class="dot">·</span> Sovereign <span class="dot">·</span> Flexible <span class="dot">·</span> Open <span class="dot">·</span> Sovereign <span class="dot">·</span> Flexible</span>
   </div>
 </div>
+
+<!-- ===================== MILESTONE: OW2 ===================== -->
+<section class="sec sec-cyan milestone" data-screen-label="Milestone OW2">
+  <div class="wrap milestone-grid">
+    <div>
+      <p class="eyebrow"><span lang="nl">Mijlpaal</span><span lang="en">Milestone</span></p>
+      <h2 lang="nl">SRDP is aangenomen als OW2-project.</h2>
+      <h2 lang="en">SRDP has been accepted as an OW2 project.</h2>
+    </div>
+    <div>
+      <p lang="nl">OW2 is een onafhankelijke, internationale open-sourcegemeenschap. Daarmee is het idee achter SRDP ondergebracht bij een open-source-initiatief, en niet bij één bedrijf.</p>
+      <p lang="en">OW2 is an independent, international open-source community. This places the idea behind SRDP with an open-source initiative, not with any single company.</p>
+      <a class="btn btn-primary" href="https://www.ow2.org/" target="_blank" rel="noopener"><span lang="nl">Meer over OW2 ↗</span><span lang="en">More about OW2 ↗</span></a>
+    </div>
+  </div>
+</section>
 
 <!-- ===================== PROBLEM ===================== -->
 <section class="sec sec-sand" data-screen-label="Why SRDP">
