@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 100" width="80" height="100" fill="#000000" role="img">
+  <!-- Hexagram 8 (Pi / Bi - Holding Together): 80x100px, 14px Yin gap -->
+  <g fill="#161616">
+    <!-- Line 6 (Top - Yin) -->
+    <rect x="0" y="0" width="33" height="11"/>
+    <rect x="47" y="0" width="33" height="11"/>
+
+    <!-- Line 4 (Yin) -->
+    <rect x="0" y="35.6" width="33" height="11"/>
+    <rect x="47" y="35.6" width="33" height="11"/>
+
+    <!-- Line 3 (Yin) -->
+    <rect x="0" y="53.4" width="33" height="11"/>
+    <rect x="47" y="53.4" width="33" height="11"/>
+
+    <!-- Line 2 (Yin) -->
+    <rect x="0" y="71.2" width="33" height="11"/>
+    <rect x="47" y="71.2" width="33" height="11"/>
+
+    <!-- Line 1 (Bottom - Yin) -->
+    <rect x="0" y="89" width="33" height="11"/>
+    <rect x="47" y="89" width="33" height="11"/>
+  </g>
+  <g fill="#7dedf6">
+    <!-- Line 5 (Yang - Solid) -->
+    <rect x="0" y="17.8" width="80" height="11" />
+  </g>
+</svg>
